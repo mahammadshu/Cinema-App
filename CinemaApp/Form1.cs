@@ -98,7 +98,7 @@ public partial class Form1 : Form
         };
         var lblBadge = new Label
         {
-            Text = "●  JSON Yaddaş Aktivdir",
+            Text = "●  TXT Yaddaş Aktivdir",
             Dock = DockStyle.Right,
             Width = 220,
             TextAlign = ContentAlignment.MiddleRight,

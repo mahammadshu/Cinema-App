@@ -9,7 +9,7 @@ public static class RepositoryFactory
         return storageType switch
         {
             StorageType.InMemory => new InMemoryMovieRepository(),
-            StorageType.File => new JsonMovieRepository(),
+            StorageType.File => new FileMovieRepository(),
             _ => throw new NotImplementedException("Bu saxlama növü hələ hazır deyil.")
         };
     }
@@ -19,7 +19,7 @@ public static class RepositoryFactory
         return storageType switch
         {
             StorageType.InMemory => new InMemorySessionRepository(),
-            StorageType.File => new JsonSessionRepository(),
+            StorageType.File => new FileSessionRepository(),
             _ => throw new NotImplementedException("Bu saxlama növü hələ hazır deyil.")
         };
     }
@@ -29,7 +29,7 @@ public static class RepositoryFactory
         return storageType switch
         {
             StorageType.InMemory => new InMemoryTicketRepository(),
-            StorageType.File => new JsonTicketRepository(),
+            StorageType.File => new FileTicketRepository(),
             _ => throw new NotImplementedException("Bu saxlama növü hələ hazır deyil.")
         };
     }
