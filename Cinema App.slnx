@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CinemaApp.BLL/CinemaApp.BLL.csproj" />
+  <Project Path="CinemaApp.ConsoleUI/CinemaApp.ConsoleUI.csproj" />
+  <Project Path="CinemaApp.Data/CinemaApp.DAL.csproj" />
+  <Project Path="CinemaApp/CinemaApp.csproj" Id="cf01571e-0d6e-4689-9fda-f7cccf7bf769" />
+</Solution>
